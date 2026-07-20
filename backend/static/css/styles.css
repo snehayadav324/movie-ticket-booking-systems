@@ -1,0 +1,7 @@
+/* Simple styles */
+body { padding-bottom: 60px; }
+#seat-map { display:flex; flex-direction:column; gap:8px; }
+.seat-row { display:flex; gap:8px }
+.seat { width:32px; height:32px; border-radius:4px; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; background:#e9ecef }
+.seat.booked { background:#6c757d; cursor:not-allowed }
+.seat.selected { background:#0d6efd; color:white }

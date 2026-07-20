@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row">
+  <div class="col-md-4">
+    <img src="{{ movie.poster_url or 'https://via.placeholder.com/300x450' }}" class="img-fluid">
+  </div>
+  <div class="col-md-8">
+    <h2>{{ movie.title }}</h2>
+    <p>{{ movie.description or 'No description available.' }}</p>
+    <p><strong>Genre:</strong> {{ movie.genre }}</p>
+    <p><strong>Duration:</strong> {{ movie.duration_minutes }} mins</p>
+    <a href="#" class="btn btn-success">Book Now</a>
+  </div>
+</div>
+{% endblock %}
