@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Select Seats for {{ show.movie.title }} - {{ show.date }} {{ show.start_time }}</h3>
+<div id="seat-map" class="mb-3">
+  <!-- Simple seat grid generated in client JS -->
+</div>
+<div>
+  <button id="proceed" class="btn btn-primary">Proceed</button>
+</div>
+<script>
+  const booked = {{ booked|tojson }};
+  const showId = {{ show.id }};
+</script>
+{% endblock %}

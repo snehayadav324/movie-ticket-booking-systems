@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    volumes:
+      - ./backend:/app
+      - ./instance:/app/instance
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+      - DATABASE_URL=sqlite:////app/instance/app.db
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - redis
+  redis:
+    image: redis:6-alpine
+    ports:
+      - "6379:6379"
